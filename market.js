@@ -1,10 +1,10 @@
-/* NEL market + negotiation pages (live data from Supabase).
+/* NCL market + negotiation pages (live data from Supabase).
    Needs supabase.js and script.js loaded first. */
 (() => {
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const M = v => `${+Number(v).toFixed(2)}M`;
-const ICON = { willing: "🟢", unsure: "🟡", unwilling: "🔴" };
+const ICON = { willing: "🔵", unsure: "🟣", unwilling: "⚪" };
 const pad = n => (n == null ? "?" : String(n).padStart(2, "0"));
 const link = p => `negotiations.html?id=${encodeURIComponent(p.slug)}`;
 const note = t => `<p style="color:var(--muted)">${t}</p>`;
